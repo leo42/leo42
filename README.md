@@ -1,37 +1,46 @@
-<h1 align="center">Leandros Holleman</h1>
 <p align="center">
-  Founder of <a href="https://lnllabs.io/">LnL Labs</a>. I design and ship secure products
-  for fintech, hiring, and infrastructure that has to stay up.
-</p>
-<p align="center">
-  <a href="https://lnllabs.io/">lnllabs.io</a> ·
-  <a href="https://github.com/LnLLabs">LnL Labs</a> ·
-  <a href="https://www.linkedin.com/in/holleman-leandros-90260a74/">LinkedIn</a> ·
-  <a href="mailto:leo@lnllabs.io">leo@lnllabs.io</a>
+  <img src="assets/banner.png" alt="LnL Labs. Hiring. Cooking. Keys. Pools." width="900">
 </p>
 
-Cyprus · EU timezone · open to remote roles and B2B contracts through a Cyprus LLC.
+# Leandros Holleman
 
-## In the works
+I build the careful version of a product. The part a person needs stays on screen. The part they should not see yet stays hidden.
 
-| | |
-|---|---|
-| **GetBeezy** | A Cyprus hiring product. Candidates publish a profile. Employers search by profession, in Greek or Greeklish, and spend a contact credit to unlock a person. Companies are checked against the EU VAT registry before they can search. Next.js, a Rust API, Postgres. |
-| **Clean Recipes** | A phone app for cooking from a recipe instead of a video. Paste a link, get a cleaned ingredient table, scale the servings, cook from one screen, and send the list to the shop. Expo and TypeScript. |
+Founder of [LnL Labs](https://lnllabs.io/). Cyprus. Open to remote work and B2B contracts.
 
-## In production
+<table>
+<tr>
+<td width="300">
+<img src="assets/clean-recipes-cook.png" alt="Clean Recipes cook screen. Ingredients line up with the step that uses them." width="280">
+</td>
+<td>
 
-| | |
-|---|---|
-| **[BroClanWallet](https://github.com/leo42/BroClanWallet)** | Open-source multisig wallet for Cardano. The most-used repo on this account. |
-| **[Clan](https://github.com/LnLLabs/Clan)** | The framework behind web-based smart wallets on Cardano. |
-| **Keypact** | Post-quantum key infrastructure. Tooling lives in [KeyPactCCTooling](https://github.com/LnLLabs/KeyPactCCTooling). |
-| **GenWealth** | Non-custodial digital inheritance. I am CTO. Site and docs are under [LnL Labs](https://github.com/LnLLabs). |
-| **Brothership Pool** | Cardano stake pool. 99.9%+ uptime, 900+ delegators, 27M+ ADA. |
-| **CyLaw** | Self-hosted legal research for Cyprus law. Retrieval, reranking, and cited answers. Live at cylaw.lnllabs.io. |
+**Clean Recipes** · in the works
 
-## How I build
+A phone app for cooking from a recipe instead of a video. Paste a link. Each ingredient sits on the step that uses it, and changing the servings rewrites the quantities. You can leave and come back to the same dish.
 
-TypeScript and React for the product. Rust when the API has to be strict. Secure keys, multisig, and recovery when the data is sensitive. CI, cloud, and validator-grade uptime when it has to stay up.
+Expo and TypeScript, headed to the Play Store.
 
-AnetaBTC V2 was the Cardano–Bitcoin bridge I architected and built.
+</td>
+</tr>
+<tr>
+<td width="300">
+<img src="assets/clean-recipes-home.png" alt="Clean Recipes home. Import a link, or continue a dish you already started." width="280">
+</td>
+<td>
+
+**GetBeezy** · in the works
+
+A hiring desk. Candidates publish a trade. Employers search in Greek, Greeklish, or English, and the card shows a first name until the company spends a credit. The company can register only when its VAT number matches the EU registry. The product speaks English, Greek, and Russian.
+
+Next.js in front of a Rust API.
+
+</td>
+</tr>
+</table>
+
+## Underneath
+
+[BroClanWallet](https://github.com/leo42/BroClanWallet) is an open multisig wallet for Cardano, and [Clan](https://github.com/LnLLabs/Clan) is the framework that grew out of it. [Keypact](https://github.com/LnLLabs/KeyPactCCTooling) is key infrastructure built for the computers that are coming. [GenWealth](https://github.com/LnLLabs/genwealth-website) is non-custodial inheritance, where I am CTO. Brothership Pool is the stake pool I operate: 27M+ ADA, 900+ delegators. [CyLaw](https://cylaw.lnllabs.io) answers questions on Cyprus law with the legislation attached.
+
+[lnllabs.io](https://lnllabs.io/) · [LinkedIn](https://www.linkedin.com/in/holleman-leandros-90260a74/) · leo@lnllabs.io
